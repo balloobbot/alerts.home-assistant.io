@@ -1,7 +1,6 @@
 ---
 title: Update Home Assistant Core to address orjson vulnerabilities
 created: 2026-12-11 00:06:59
-security: true
 integrations:
   - homeassistant
 homeassistant: "<2026.12.2"

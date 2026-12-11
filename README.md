@@ -22,10 +22,6 @@ When the alert was updated.
 
 Home Assistant versions impacted.
 
-### Security (optional)
-
-Set `security: true` if the affected Home Assistant Core versions have a vulnerability. Home Assistant requests an update check when the alert applies to the installation.
-
 ### GitHub issue (optional)
 
 URL of a relevant GitHub issue.
