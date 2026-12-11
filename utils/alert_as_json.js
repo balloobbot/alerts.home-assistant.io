@@ -6,6 +6,7 @@ module.exports = function(alert, extended) {
         title: alert.data.title,
         created: alert.data.created,
         updated: alert.data.updated,
+        security: alert.data.security,
         integrations: alert.data.integrations?.map(integration => new VersionedItem(integration)),
         packages: alert.data.packages?.map(package => new VersionedItem(package)),
         homeassistant: !alert.data.homeassistant ? undefined : new VersionedItem(
